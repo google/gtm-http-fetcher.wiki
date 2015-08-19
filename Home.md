@@ -30,7 +30,7 @@ useful.
 | GTMHTTPFetcherLogging.h/m | http logging (often helpful) |
 | GTMHTTPFetcherService.h/m, GTMHTTPFetchHistory.h/m | history across fetches |
 | GTMMIMEDocument.h/m, GTMGatherInputStream.h/m | multipart MIME uploads |
-| GTMHTTPUploadFetcher.h/m | [resumable-uploads](http://code.google.com/apis/gdata/docs/resumable_upload.html) |
+| GTMHTTPUploadFetcher.h/m | [resumable-uploads](https://developers.google.com/gdata/docs/resumable_upload) |
 
 ### ARC Compatibility ###
 
@@ -407,7 +407,7 @@ will return the cached data to the client along with a 200 status, hiding the
 304. Caching is controlled by the `shouldCacheETaggedData` property, which
 defaults to `NO`.
 
-See the header [GTMHTTPFetcherService.h](http://code.google.com/p/gtm-http-fetcher/source/browse/trunk/Source/GTMHTTPFetcherService.h)
+See the header [GTMHTTPFetcherService.h](https://github.com/google/gtm-http-fetcher/blob/master/Source/GTMHTTPFetcherService.h)
 for the service properties.
 
 ### Stopping Fetchers ###
